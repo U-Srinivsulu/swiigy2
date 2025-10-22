@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Noodle Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #e67e22;
+    }
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .dish-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+    .dish-card:hover {
+      transform: scale(1.02);
+    }
+    .dish-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .dish-info {
+      padding: 15px;
+    }
+    .dish-name {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #333;
+    }
+    .dish-price {
+      color: #27ae60;
+      font-size: 16px;
+    }
+    .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-family: inherit;
+  color: #fff;
+  background-color: orange; /* Bootstrap Blue */
+  border: 2px solid #000;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background-color: transparent;
+  color: #000;
+}
+
+  </style>
+</head>
+<body>
+
+  <h1>Our Noodle Specials 🍜</h1>
+  
+  <div class="menu-container">
+    <div class="dish-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427008/download_1_qrxt2f.jpg" alt="Spicy Beef Noodles">
+      <div class="dish-info">
+        <div class="dish-name">Spicy Beef Noodles</div>
+        <div class="dish-price">₹220</div>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+    
+    <div class="dish-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427009/download_2_eaxfwe.jpg" alt="Kimchi Ramen">
+      <div class="dish-info">
+        <div class="dish-name">Kimchi Ramen</div>
+        <div class="dish-price">₹200</div>
+       <a href="{% url 'cart' %}" class="btn">Order Now</a>      </div>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427006/download_3_upbzcj.jpg" alt="Black Bean Noodles">
+      <div class="dish-info">
+        <div class="dish-name">Black Bean Noodles</div>
+        <div class="dish-price">₹240</div>
+         <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427004/download_4_stt3wk.jpg" alt="Creamy Garlic Udon">
+      <div class="dish-info">
+        <div class="dish-name">Creamy Garlic Udon</div>
+        <div class="dish-price">₹230</div>
+         <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427001/download_5_jzmsyg.jpg" alt="Veg Hakka Noodles">
+      <div class="dish-info">
+        <div class="dish-name">Veg Hakka Noodles</div>
+        <div class="dish-price">₹180</div>
+         <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427013/download_l3hrgi.jpg" alt="Paneer Chili Garlic Noodles">
+      <div class="dish-info">
+        <div class="dish-name">Paneer Chili Garlic Noodles</div>
+        <div class="dish-price">₹210</div>
+         <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426999/download_7_o9lsqu.jpg" alt="Hot & Spicy Ramen">
+      <div class="dish-info">
+        <div class="dish-name">Hot & Spicy Ramen</div>
+        <div class="dish-price">₹190</div>
+         <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427011/download_8_rmtkxq.jpg" alt="Egg Fried Noodles">
+      <div class="dish-info">
+        <div class="dish-name">Egg Fried Noodles</div>
+        <div class="dish-price">₹170</div>
+         <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427003/download_9_jj7c5e.jpg" alt="Schezwan Veg Noodles">
+      <div class="dish-info">
+        <div class="dish-name">Schezwan Veg Noodles</div>
+        <div class="dish-price">₹185</div>
+         <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="dish-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427005/download_10_ns0wz3.jpg" alt="Tomato Garlic Noodles">
+      <div class="dish-info">
+        <div class="dish-name">Tomato Garlic Noodles</div>
+        <div class="dish-price">₹175</div>
+         <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

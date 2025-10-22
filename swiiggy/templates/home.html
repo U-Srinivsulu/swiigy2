@@ -1,0 +1,302 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swiggy Clone</title>
+  <link rel="stylesheet" href="{% static 'css/home.css' %}">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="#">
+        <img width="180px" height="60px" 
+          src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/portal/static-assets/images/swiggy_logo_white.png" 
+          alt="Swiggy Logo">
+      </a>
+    </div>
+    <div class="nav-right">
+      <a href="#" class="nav-link" style="color:#000">Home</a>
+      <a href="#" class="nav-link" style="color:#000">Partner with us</a>
+      <a href="#" class="nav-link" style="color:#000">Cart</a>
+      <a href="{% url 'signup' %}" style='text-decoration:none; color:#000'>Signup</a>
+     <a href="{% url 'login' %}" class="nav-link" style="color:#000">Login</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-container">
+      <h1>Order food & groceries. Discover best restaurants. Swiggy it!</h1>
+      <div class="search-bar">
+        <div class="location-box">
+          <span class="icon">📍</span>
+          <input type="text" placeholder="Enter your delivery location" class="location-input">
+          <span class="dropdown">▼</span>
+        </div>
+        <div class="search-box">
+          <input type="text" placeholder="Search for restaurant, item or more" class="search-input">
+          <button class="search-btn">🔍</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="food-categories">
+  <h2>What's on your mind?</h2>
+  <div class="category-container">
+    <div class="category">
+      <a href="{% url 'products' %}">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398332/cholebaturi_meuquu.avif" alt="Chole Bhature">
+      </a>
+      <p>Chole Bhature</p>
+    </div>
+    <div class="category">
+      <a href="{% url 'products' %}">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398340/Noodles_oz52ea.avif" alt="Noodles">
+      </a>
+      <p>Noodles</p>
+    </div>
+    <div class="category">
+      <a href="{% url 'products' %}">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398357/Kichidi_xrufcz.avif" alt="Khichdi">
+      </a>
+      <p>Khichdi</p>
+    </div>
+    <div class="category">
+      <a href="{% url 'products' %}">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398367/paratha._w4mesx.avif" alt="Paratha">
+      </a>
+      <p>Paratha</p>
+    </div>
+    <div class="category">
+      <a href="{% url 'products' %}">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398379/chinese_prsy3n.avif" alt="Chinese">
+      </a>
+      <p>Chinese</p>
+    </div>
+    <div class="category">
+      <a href="{% url 'products' %}">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398390/coffe_ht7iiz.avif" alt="Coffee">
+      </a>
+      <p>Coffee</p>
+    </div>
+    <div class="category">
+      <a href="{% url 'products' %}">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398399/Lassi_ado305.avif" alt="Lassi">
+      </a>
+      <p>Lassi</p>
+    </div>
+  </div>
+</section>
+
+<section class="restaurants">
+  <h2>Top restaurant chains in Chhindwara</h2>
+  <div class="restaurant-container">
+    <div class="restaurant-card">
+      <a href="{% url 'bakery'%}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398407/Bakey_World_ast2vg.avif" alt="Bakery World">
+      </a>
+      <div class="info">
+        <h3>Bakery World</h3>
+        <p>⭐ 4.2 • 45-50 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <a href="{% url 'biriyani' %}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398415/Adil_Hotel_isopz2.avif" alt="Adil Hotel">
+      </a>
+      <div class="info">
+        <h3>Adil Hotel</h3>
+        <p>⭐ 4.6 • 50-60 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <a href="{% url 'waffle' %}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398422/Hotel_sai_nithin_sai_restaurant_q2gwoh.avif" alt="Hotel Sai Nath">
+      </a>
+      <div class="info">
+        <h3>Hotel Sai Nath & Sai Restaurant</h3>
+        <p>⭐ 4.2 • 40-45 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <a href="{% url 'noodles' %}">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398430/The_fusion_lounge_huhvhk.avif" alt="Fusion Lounge">
+      </a>
+      <div class="info">
+        <h3>The Fusion Lounge</h3>
+        <p>⭐ 4.1 • 65-75 mins</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="restaurants">
+  <div class="restaurant-container">
+    <div class="restaurant-card">
+      <a href="{% url 'biriyani'%}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426235/Ambur-Chicken-Biriyani_dpbkdm.jpg" alt="Bakery World">
+      </a>
+      <div class="info">
+        <h3>Biriyani-House</h3>
+        <p>⭐ 4.2 • 45-50 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+     <a href="{% url 'biriyani' %}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757423425/noodles_jvfbtd.avif" alt="Adil Hotel">
+      </a>
+      <div class="info">
+        <h3>Ranga-Hotel</h3>
+        <p>⭐ 4.6 • 50-60 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <a href="{% url 'waffle' %}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398422/Hotel_sai_nithin_sai_restaurant_q2gwoh.avif" alt="Hotel Sai Nath">
+      </a>
+      <div class="info">
+        <h3>Mefil-Restaurant</h3>
+        <p>⭐ 4.2 • 40-45 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <a href="{% url 'noodles' %}">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398367/paratha._w4mesx.avif" alt="Fusion Lounge">
+      </a>
+      <div class="info">
+        <h3>Pistha-House</h3>
+        <p>⭐ 4.1 • 65-75 mins</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="restaurants">
+  <div class="restaurant-container">
+    <div class="restaurant-card">
+      <a href="{% url 'bakery'%}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398332/cholebaturi_meuquu.avif" alt="Bakery World">
+      </a>
+      <div class="info">
+        <h3>Ulavalacharu</h3>
+        <p>⭐ 4.2 • 45-50 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <a href="{% url 'biriyani' %}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757423426/pizza2_dyuvbt.avif" alt="Adil Hotel">
+      </a>
+      <div class="info">
+        <h3>Golden Taj</h3>
+        <p>⭐ 4.6 • 50-60 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <a href="{% url 'waffle' %}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757423426/panner_zpopoc.avif" alt="Hotel Sai Nath">
+      </a>
+      <div class="info">
+        <h3>Tadipatri Dum briyani</h3>
+        <p>⭐ 4.2 • 40-45 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <a href="{% url 'noodles' %}">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426231/download_4_zonqps.jpg" alt="Fusion Lounge">
+      </a>
+      <div class="info">
+        <h3>Alexnder-Hotel</h3>
+        <p>⭐ 4.1 • 65-75 mins</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="restaurants">
+    <div class="restaurant-container">
+    <div class="restaurant-card">
+      <a href="{% url 'bakery'%}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426231/download_1_ugwi2f.jpg" alt="Bakery World">
+      </a>
+      <div class="info">
+        <h3>Bakery World</h3>
+        <p>⭐ 4.2 • 45-50 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <a href="{% url 'biriyani' %}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427001/download_5_jzmsyg.jpg" alt="Adil Hotel">
+      </a>
+      <div class="info">
+        <h3>Adil Hotel</h3>
+        <p>⭐ 4.6 • 50-60 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <a href="{% url 'waffle' %}">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427003/download_9_jj7c5e.jpg" alt="Hotel Sai Nath">
+      </a>
+      <div class="info">
+        <h3>Hotel Sai Nath & Sai Restaurant</h3>
+        <p>⭐ 4.2 • 40-45 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <a href="{% url 'noodles' %}">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757427011/download_8_rmtkxq.jpg" alt="Fusion Lounge">
+      </a>
+      <div class="info">
+        <h3>The Fusion Lounge</h3>
+        <p>⭐ 4.1 • 65-75 mins</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Company</h3>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Team</a>
+      </div>
+
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <a href="{% url 'help' %}">Help & Support</a>
+        <a href="#">Partner with us</a>
+        <a href="#">Ride with us</a>
+      </div>
+
+      <div class="footer-section">
+        <h3>Legal</h3>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+              <a href="https://www.swiggy.com/restaurants"><i class='bx bxl-facebook-circle'></i></a>
+              <a href="https://x.com/Swiggy?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"><i class='bx bxl-twitter'></i></a>
+              <a href="https://www.instagram.com/swiggyindia/?hl=en"><i class='bx bxl-instagram'></i></a>
+            </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Swiggy Clone. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+

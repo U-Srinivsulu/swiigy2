@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurants in Chhindwara</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #333;
+    }
+  
+
+    .restaurant-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 30px 40px;
+    }
+
+    .restaurant-card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.2s ease-in-out;
+      cursor: pointer;
+    }
+
+    .restaurant-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .restaurant-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-bottom: 1px solid #eee;
+    }
+
+    .restaurant-info {
+      padding: 15px;
+    }
+
+    .restaurant-info h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      color: #222;
+    }
+
+    .restaurant-info .rating {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 8px;
+    }
+
+    .restaurant-info .rating span {
+      color: green;
+      font-weight: bold;
+    }
+
+    .restaurant-info p {
+      margin: 0;
+      font-size: 13px;
+      color: #666;
+      line-height: 1.4;
+    }
+    .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-family: inherit;
+  color: #fff;
+  background-color: orange; /* Bootstrap Blue */
+  border: 2px solid #000;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background-color: transparent;
+  color: #000;
+}
+  </style>
+</head>
+<body>
+        <a href="{% url 'home' %}" style=" background: #fff;text-decoration:none;
+        border-radius: 70px; padding:20px; margin:20px">Back</a>
+  <!-- Restaurant Grid -->
+  <div class="restaurant-grid">
+
+    <div class="restaurant-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757423426/pizza2_dyuvbt.avif" alt="Pizza Hut">
+      <div class="restaurant-info">
+        <h3>Pizza Hut</h3>
+        <div class="rating"><span>★ 4.3</span> • 60-70 mins</div>
+        <p>Pizzas<br>Chhindwara City</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="restaurant-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757423425/waffle_wdkgja.avif" alt="The Belgian Waffle Co.">
+      <div class="restaurant-info">
+        <h3>The Belgian Waffle Co.</h3>
+        <div class="rating"><span>★ 4.6</span> • 65-75 mins</div>
+        <p>Waffle, Desserts, Ice Cream<br>Mohan Nagar</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+
+      </div>
+    </div>
+
+    <div class="restaurant-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757423426/panner_zpopoc.avif" alt="The Kohli's">
+      <div class="restaurant-info">
+        <h3>The Kohli's</h3>
+        <div class="rating"><span>★ 3.6</span> • 60-70 mins</div>
+        <p>Chinese, Biryani, Beverages<br>Chhindwara City</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+
+      </div>
+    </div>
+
+    <div class="restaurant-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757423425/bites_eyeq9k.avif" alt="Healthy Bites">
+      <div class="restaurant-info">
+        <h3>Healthy Bites</h3>
+        <div class="rating"><span>★ 4.0</span> • 55-65 mins</div>
+        <p>Salads<br>Chhindwara City</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+
+      </div>
+    </div>
+
+    <div class="restaurant-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757423425/burger_vxnvof.avif" alt="The Burger House">
+      <div class="restaurant-info">
+        <h3>The Burger House</h3>
+        <div class="rating"><span>★ 3.9</span> • 65-75 mins</div>
+        <p>Beverages, Fast Food, Burgers<br>Chhindwara City</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+
+      </div>
+    </div>
+
+    <div class="restaurant-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757421719/ice_cream_svcrfc.avif" alt="Raimens Cafe 79">
+      <div class="restaurant-info">
+        <h3>Raimens Cafe 79</h3>
+        <div class="rating"><span>★ 4.4</span> • 55-65 mins</div>
+        <p>Bakery, Pizzas, Snacks<br>VIP Road</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+
+      </div>
+    </div>
+
+    <div class="restaurant-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757399209/pure_veg_yqeu5o.jpg" alt="food of indians">
+      <div class="restaurant-info">
+        <h3>food of indians</h3>
+        <div class="rating"><span>★ 4.3</span> • 60-70 mins</div>
+        <p>Chinese, Beverages<br>Shanichara Bazaar</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+
+      </div>
+    </div>
+
+    <div class="restaurant-card">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757421825/world_vljjtq.avif" alt="Bakery World">
+      <div class="restaurant-info">
+        <h3>Bakery World</h3>
+        <div class="rating"><span>★ 4.2</span> • 60-70 mins</div>
+        <p>Bakery, Ice Cream, Snacks<br>Parasia Road</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

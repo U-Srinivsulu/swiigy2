@@ -1,0 +1,273 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swiggy Clone</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <style>
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .navbar .logo {
+      width: 40px;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li {
+      display: inline;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .navbar ul li a:hover {
+      color: #ff5200;
+    }
+
+    /* Products Section */
+    #products {
+      padding: 50px 20px;
+      background: #fff;
+      text-align: center;
+      min-height: 90vh;
+    }
+
+    #products h1 {
+      font-size: 28px;
+      color: #ff5200;
+      margin-bottom: 30px;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .product-card {
+      background: #fafafa;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product-card h3 {
+      font-size: 18px;
+      margin: 12px 0 8px;
+      color: #333;
+    }
+
+    .product-card p {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .product-card .button {
+      display: inline-block;
+      background: #ff5200;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .product-card .button:hover {
+      background: #e64a00;
+    }
+     .btn-back {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-family: sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+    border: 2px solid #333;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .btn-back:hover {
+    background-color: orange;
+    color: #fff;
+  }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="{% url 'home' %}">
+       <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757422117/download_1_nqe8lh.png" alt="Logo" class="logo">
+    </a>
+    <ul>
+      <li><a href="#">Swiggy Corporate</a></li>
+      <li><a href="#">Search</a></li>
+      <li><a href="#">Offers</a></li>
+      <li><a href="{% url 'help' %}">Help</a></li>
+      <li><a href="{% url 'login' %}">Log out</a></li>
+      <li><a href="{% url 'cart' %}">Cart (0)</a></li>
+    </ul>
+  </nav>
+
+  <!-- Products Section -->
+  <section id="products">
+    <h1>Popular Dishes</h1>
+    <div class="products-grid">
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398305/dos_gntm4w.jpg" alt="Dosa">
+        <h3>DOSA</h3>
+        <p>₹100</p>
+        <a href="{% url 'add_to_cart' 1 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398312/puri_uzrsit.jpg" alt="Puri">
+        <h3>Puri</h3>
+        <p>₹80</p>
+        <a href="{% url 'add_to_cart' 2 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757414026/idly_bkvaxk.jpg" alt="Idly">
+        <h3>Idly</h3>
+        <p>₹80</p>
+        <a href="{% url 'add_to_cart' 3 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757399193/Appam_z74jza.jpg" alt="Appam">
+        <h3>Appam</h3>
+        <p>₹120</p>
+        <a href="{% url 'add_to_cart' 4 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757399200/veg_burger_yfdspf.jpg" alt="Pure Veg">
+        <h3>Pure Veg</h3>
+        <p>₹120</p>
+        <a href="{% url 'add_to_cart' 5 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757399209/pure_veg_yqeu5o.jpg" alt="Veg Burger">
+        <h3>Veg Burger</h3>
+        <p>₹120</p>
+        <a href="{% url 'add_to_cart' 6 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe525e4lGllloQk9y1o8RLK-inP9Klymxdog&s" alt="Chicken Biryani">
+        <h3>Chicken Biryani</h3>
+        <p>₹180</p>
+        <a href="{% url 'add_to_cart' 7 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2023/07/paneer-butter-masala-recipe.jpg" alt="Paneer Butter Masala">
+        <h3>Paneer Butter Masala</h3>
+        <p>₹220</p>
+        <a href="{% url 'add_to_cart' 8 %}" class="button">Add to Cart</a>
+      </div>
+    </div>
+    <div class="products-grid">
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398305/dos_gntm4w.jpg" alt="Dosa">
+        <h3>DOSA</h3>
+        <p>₹100</p>
+        <a href="{% url 'add_to_cart' 1 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757398312/puri_uzrsit.jpg" alt="Puri">
+        <h3>Puri</h3>
+        <p>₹80</p>
+        <a href="{% url 'add_to_cart' 2 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757414026/idly_bkvaxk.jpg" alt="Idly">
+        <h3>Idly</h3>
+        <p>₹80</p>
+        <a href="{% url 'add_to_cart' 3 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757399193/Appam_z74jza.jpg" alt="Appam">
+        <h3>Appam</h3>
+        <p>₹120</p>
+        <a href="{% url 'add_to_cart' 4 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757399200/veg_burger_yfdspf.jpg" alt="Pure Veg">
+        <h3>Pure Veg</h3>
+        <p>₹120</p>
+        <a href="{% url 'add_to_cart' 5 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757399209/pure_veg_yqeu5o.jpg" alt="Veg Burger">
+        <h3>Veg Burger</h3>
+        <p>₹120</p>
+        <a href="{% url 'add_to_cart' 6 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe525e4lGllloQk9y1o8RLK-inP9Klymxdog&s" alt="Chicken Biryani">
+        <h3>Chicken Biryani</h3>
+        <p>₹180</p>
+        <a href="{% url 'add_to_cart' 7 %}" class="button">Add to Cart</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2023/07/paneer-butter-masala-recipe.jpg" alt="Paneer Butter Masala">
+        <h3>Paneer Butter Masala</h3>
+        <p>₹220</p>
+        <a href="{% url 'add_to_cart' 8 %}" class="button">Add to Cart</a>
+      </div>
+    </div>
+  </section>
+   <a href="{% url 'home' %}" class="btn-back" style="margin:100px">← Back</a>
+
+</body>
+</html>

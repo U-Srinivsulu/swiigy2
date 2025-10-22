@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Biryani Menu</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff8f0;
+      margin: 0;
+      padding: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #cc5500;
+      margin-bottom: 40px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .item {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      text-align: center;
+    }
+
+    .item:hover {
+      transform: scale(1.03);
+    }
+
+    .item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .details {
+      padding: 15px;
+    }
+
+    .details h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+      color: #333;
+    }
+
+    .details p {
+      margin: 0;
+      color: #cc5500;
+      font-weight: bold;
+    }
+    .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-family: inherit;
+  color: #fff;
+  background-color: orange; /* Bootstrap Blue */
+  border: 2px solid #000;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background-color: transparent;
+  color: #000;
+}
+  </style>
+</head>
+<body>
+
+  <h1>🍽️ Biryani Menu</h1>
+
+  <div class="gallery">
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426231/images_t54yfw.jpg" alt="Hyderabadi Biryani">
+      <div class="details">
+        <h3>Hyderabadi Biryani</h3>
+        <p>₹250</p>
+         <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426230/download_6_ccvif6.jpg" alt="Lucknowi Biryani">
+      <div class="details">
+        <h3>Lucknowi Biryani</h3>
+         <p>₹240</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426230/download_5_ysmcs1.jpg" alt="Clay Pot Chicken Biryani">
+      <div class="details">
+        <h3>Clay Pot Chicken Biryani</h3>
+        <p>₹280</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426231/download_4_zonqps.jpg" alt="Andhra Chicken Biryani">
+      <div class="details">
+        <h3>Andhra Chicken Biryani</h3>
+        <p>₹260</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426231/download_3_smms11.jpg" alt="Dum Chicken Biryani">
+      <div class="details">
+        <h3>Dum Chicken Biryani</h3>
+        <p>₹250</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426231/download_2_q2rmiz.jpg" alt="Mutton Biryani with Egg">
+      <div class="details">
+        <h3>Mutton Biryani with Egg</h3>
+        <p>₹320</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426231/download_1_ugwi2f.jpg" alt="Chicken Drumstick Biryani">
+      <div class="details">
+        <h3>Chicken Drumstick Biryani</h3>
+        <p>₹270</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426231/download_oafhuk.jpg" alt="Sealed Pot Biryani">
+      <div class="details">
+        <h3>Sealed Pot Biryani</h3>
+        <p>₹230</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426235/Ambur-Chicken-Biriyani_dpbkdm.jpg" alt="Ambur Chicken Biryani">
+      <div class="details">
+        <h3>Ambur Chicken Biryani</h3>
+        <p>₹240</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+    
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426231/download_4_zonqps.jpg" alt="Andhra Chicken Biryani">
+      <div class="details">
+        <h3>Andhra Chicken Biryani</h3>
+        <p>₹260</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426231/download_3_smms11.jpg" alt="Dum Chicken Biryani">
+      <div class="details">
+        <h3>Dum Chicken Biryani</h3>
+        <p>₹250</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+     <div class="gallery">
+    <div class="item">
+      <img src="https://res.cloudinary.com/dfnc7bmyb/image/upload/v1757426231/images_t54yfw.jpg" alt="Hyderabadi Biryani">
+      <div class="details">
+        <h3>Hyderabadi Biryani</h3>
+        <p>₹250</p>
+        <a href="{% url 'cart' %}" class="btn">Order Now</a>
+      </div>
+    </div>
+</body>
+</html>

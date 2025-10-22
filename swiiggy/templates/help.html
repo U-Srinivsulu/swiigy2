@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Swiggy Partner Onboarding</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1000px;
+      margin: 0 auto;
+      background-color: white;
+    }
+
+    .sidebar {
+      width: 250px;
+      background-color: #f0f4fa;
+      padding: 20px;
+    }
+
+    .sidebar h3 {
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+
+    .sidebar div {
+      margin-bottom: 10px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .sidebar div.active {
+      background-color: white;
+      padding: 10px;
+      border-radius: 4px;
+      color: black;
+    }
+
+    .main-content {
+      flex-grow: 1;
+      padding: 30px;
+    }
+
+    .main-content h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .main-content .highlight {
+      color: #ff6600;
+      font-weight: bold;
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .faq-item {
+      border-top: 1px solid #ddd;
+      padding: 15px 0;
+      font-size: 16px;
+    }
+
+    .faq-item:first-of-type {
+      border-top: none;
+    }
+    .btn-back {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-family: sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+    border: 2px solid #333;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .btn-back:hover {
+    background-color: orange;
+    color: #fff;
+  }
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="sidebar">
+    <div class="active">Partner Onboarding</div>
+    <div>Legal</div>
+    <div>FAQs</div>
+    <div>Instamart Onboarding</div>
+    <div>IRCTC FAQ</div>
+  </div>
+
+  <div class="main-content">
+    <h2>Partner Onboarding</h2>
+    <span class="highlight">I want to partner my restaurant with Swiggy</span>
+
+    <div class="faq-item">What are the mandatory documents needed to list my restaurant on Swiggy?</div>
+    <div class="faq-item">I want to opt-out from Google reserve</div>
+    <div class="faq-item">After I submit all documents, how long will it take for my restaurant to go live on Swiggy?</div>
+    <div class="faq-item">What is this one time Onboarding fees? Do I have to pay for it while registering?</div>
+    <div class="faq-item">Who should I contact if I need help & support in getting onboarded?</div>
+    <div class="faq-item">How much commission will I be charged by Swiggy?</div>
+  </div>
+</div>
+
+ <a href="{% url 'home' %}" class="btn-back" style="margin:100px">← Back</a>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Order Confirmed</title>
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background: #f8f8f8;
+      font-family: Arial, sans-serif;
+    }
+    .confirm-box {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .confirm-box h1 {
+      color: #28a745;
+      margin-bottom: 15px;
+    }
+    .confirm-box p {
+      margin-bottom: 20px;
+      color: #555;
+    }
+    .back-btn {
+      background: #ff5200;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .back-btn:hover {
+      background: #e64a00;
+    }
+  </style>
+</head>
+<body>
+  <div class="confirm-box">
+    <h1>✅ Order Confirmed!</h1>
+    <p>Your food will be delivered shortly.</p>
+    <a href="{% url 'products' %}" class="back-btn">Back to Home</a>
+  </div>
+</body>
+</html>
